@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RevRunnersX1</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header class="sticky-header">
+        <div class="menu">
+          <a class="menu-item">Home</a>
+          <a class="menu-item">About Us</a>
+          <a class="menu-item">Contact</a>
+          <a class="menu-item" href="#customers">Clients</a>
+        </div>
+    </header>
+    
+    <div class="rubrik">
+        
+        
+        <div>
+
+    <div class="container">
+
+    <!-- HERO / PRODUCT PREVIEW INTRO -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>RevRunnersX1</h1>
+        <p>
+          We wanted our customers to be able to feel the immense and pompous feeling of driving a car, BUT WITH SHOES!! is u broke? still wanna rev? this for u. 😁
+        </p>
+      </div>
+
+      <div class="hero-preview">
+        <img src="/imgs/shoes.png" width="300" height="300">
+      </div>
+    </section>
+
+    <!-- DESCRIPTION -->
+    <section class="description">
+      <h2>What is it?</h2>
+      <p>
+        A cheap alternative for people who ain't got no flyys for a car. 
+        <br><br>
+        If u ain't got rackzzz for these shoes, u broke ash 💸🚫. We highly recommend seeking a job application. (or gambling)
+      </p>
+    </section>
+
+  <section class="gallery" id="customers">
+    <h2>Our happy customers</h2>
+      <div class="gallery-grid">
+        <img src="imgs/happy_customer1.png" alt="customer 1">
+        <img src="imgs/happy_customer4.jpg" alt="customer 4">
+        <img src="imgs/happy_customer5.jpg" alt="customer 5">
+        <img src="imgs/happy_customer6.png" alt="customer 6">
+      </div>
+  </section>
+
+    <!-- PREORDER -->
+    <section class="preorder">
+      <h3>Be the first to experience excellence! Join our movement to destroy the ozone layer once and for all.</h3>
+      <button onclick="playSound()">Preorder Now for only 20 000₹</button>
+    </section>
+
+    <footer>
+      © RevRunners — All rights reserved.
+    </footer>
+
+  </div>
+
+    <audio id="clickSound" src="sounds/enginerev.mp3"></div>
+
+<script>
+    
+  function playSound() {
+    const sound = document.getElementById("clickSound");
+    sound.currentTime = 0;
+    sound.volume = 0.2;
+    sound.play();
+  }
+  
+</script>
+</body>
+</html>
